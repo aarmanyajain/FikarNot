@@ -1,5 +1,7 @@
 # Welcome to your Expo app 👋
 
+Here is the apk download link: https://drive.google.com/file/d/1QbndzEh_ZHu82_IPuU9ll0niUfaosbpz/view?usp=sharing
+
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
